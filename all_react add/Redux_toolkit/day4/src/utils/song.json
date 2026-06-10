@@ -1,0 +1,26 @@
+ [
+  {
+    "url": "/src/audio/song1.mp3",
+    "title": "Jaan Kehte They",
+    "artist": "Kunaal Vermaa",
+    "album": "Single",
+    "year": 2024,
+    "thumbnail": "https://source.unsplash.com/400x400/?music,night"
+  },
+  {
+    "url": "/src/audio/song2.mp3",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "album": "Divide",
+    "year": 2017,
+    "thumbnail": "https://source.unsplash.com/400x400/?guitar"
+  },
+  {
+    "url": "/src/audio/song3.mp3",
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "album": "Future Nostalgia",
+    "year": 2020,
+    "thumbnail": "https://source.unsplash.com/400x400/?disco"
+  }
+]

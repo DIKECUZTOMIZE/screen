@@ -1,0 +1,5 @@
+ @import 'tailwindcss';
+ /* add in global css */
+.input {
+  @apply w-full border px-3 py-2 rounded-md outline-none bg-gray-100;
+}
